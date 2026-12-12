@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.learnsphere.service.ClassroomServiceTest
+-------------------------------------------------------------------------------
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 18.51 s -- in com.learnsphere.service.ClassroomServiceTest
