@@ -55,16 +55,16 @@ export default function Navbar({ onOpenSearch }: NavbarProps) {
       <div className="flex items-center gap-4 md:gap-6">
         <Link href="/" className="flex items-center gap-3 group">
           <div className="relative shrink-0">
-            <img src="/intelskill-logo.svg" alt="IntelSkill" className="h-10 w-10 drop-shadow-sm group-hover:scale-105 transition-transform duration-300" />
+            <img src="/cloudwavetech-logo.svg" alt="CloudWaveTech" className="h-10 w-10 drop-shadow-sm group-hover:scale-105 transition-transform duration-300" />
           </div>
           <div className="hidden sm:block">
             <div className="flex items-center gap-1.5">
-              <span className="font-black text-lg tracking-tight text-slate-900 group-hover:text-blue-600 transition-colors">IntelSkill</span>
+              <span className="font-black text-lg tracking-tight text-slate-900 group-hover:text-blue-600 transition-colors">CloudWaveTech</span>
               <span className="text-[9px] uppercase font-bold tracking-widest px-1.5 py-0.5 rounded-full bg-slate-900 text-cyan-300 border border-cyan-800/50 font-mono">
                 AI·LMS
               </span>
             </div>
-            <p className="text-[10px] text-slate-400 -mt-0.5 font-medium font-mono">From Learning to Placement</p>
+            <p className="text-[10px] text-slate-400 -mt-0.5 font-medium font-mono">Cloud. Connect. Innovate.</p>
           </div>
         </Link>
 
