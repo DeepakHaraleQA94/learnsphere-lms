@@ -19,16 +19,16 @@ export default function PublicFooter() {
           <div className="lg:col-span-2 space-y-4">
             <div className="flex items-center gap-3">
               <img
-                src="/intelskill-logo.svg"
-                alt="IntelSkill"
+                src="/cloudwavetech-logo.svg"
+                alt="CloudWaveTech"
                 className="h-12 w-12 drop-shadow-md shrink-0"
               />
               <div>
                 <div className="font-black text-white text-base tracking-tight font-sans">
-                  IntelSkill
+                  CloudWaveTech
                 </div>
                 <div className="text-[11px] text-cyan-400 font-mono tracking-wide">
-                  AI · LMS &nbsp;•&nbsp; NEP 2026 Aligned
+                  Cloud &nbsp;•&nbsp; Technology Solutions
                 </div>
               </div>
             </div>
@@ -77,7 +77,7 @@ export default function PublicFooter() {
 
         <div className="mt-12 pt-8 border-t border-slate-800 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
           <div className="flex flex-wrap items-center gap-3">
-            <span>© 2026 IntelSkill India Inc.</span>
+            <span>© 2026 CloudWaveTech. All rights reserved.</span>
             <span>•</span>
             <span>IIT Bombay • IIT Delhi • BITS Pilani • IISc Bangalore Network</span>
             <span>•</span>
