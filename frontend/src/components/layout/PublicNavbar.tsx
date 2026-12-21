@@ -71,8 +71,8 @@ export default function PublicNavbar() {
         <Link href="/" className="flex items-center gap-3.5 group shrink-0">
           <div className="relative shrink-0">
             <img
-              src="/intelskill-logo.svg"
-              alt="IntelSkill"
+              src="/cloudwavetech-logo.svg"
+              alt="CloudWaveTech"
               className="h-11 w-11 drop-shadow-sm group-hover:scale-110 transition-transform duration-300"
             />
             <span className="absolute -top-1 -right-1 w-3 h-3 rounded-full bg-emerald-400 border-2 border-white animate-pulse shadow-sm" />
@@ -85,11 +85,11 @@ export default function PublicNavbar() {
                 IntelSkill
               </span>
               <span className="text-[10px] font-bold tracking-widest px-2 py-0.5 rounded-full bg-gradient-to-r from-blue-600 to-indigo-600 text-white font-mono uppercase hidden sm:inline-block shadow-xs">
-                AI · LMS
+                TECH PLATFORM
               </span>
             </div>
             <span className="text-[11px] font-semibold text-slate-400 tracking-wide font-mono hidden md:block">
-              Learn. Build. Perform.
+              Cloud. Connect. Innovate.
             </span>
           </div>
         </Link>
