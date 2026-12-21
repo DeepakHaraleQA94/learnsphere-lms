@@ -14,8 +14,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "IntelSkill - Multi-Institute Smart Learning Management System",
-  description: "Enterprise Multi-Tenant Learning Management System with Live Classes, Online Code Compiler Sandbox, and AI Mock Interview Engine.",
+  title: "CloudWaveTech - Technology Platform",
+  description: "CloudWaveTech technology platform.",
 };
 
 export default function RootLayout({
